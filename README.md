@@ -1,4 +1,5 @@
-# Global E-Commerce Data Analysis & EDA Pipeline
+# Ecommerce-sales-analytics-python
+
 
 A 2-part end-to-end data analyst project showcasing data sanitation, programmatic integrity auditing, and exploratory data analysis.
 
